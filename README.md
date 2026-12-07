@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 7 more saved since for the same skill library. They cover AI agents, design and motion, video, automation, security and hardware. Each one was reviewed and saved as a skill for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 8 more saved since for the same skill library. They cover AI agents, design and motion, video, automation, security and hardware. Each one was reviewed and saved as a skill for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**45 repositories, 9 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**46 repositories, 9 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -29,6 +29,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [shajidhasan/batname](https://github.com/shajidhasan/batname) | Generate texts like "The Batman (2022)" film logo | Svelte |
 | [WatermelonCorp/watermelon-platform](https://github.com/WatermelonCorp/watermelon-platform) | Free React and Tailwind UI catalogue: components, animated blocks and dashboards, with a no-key MCP server and shadcn registry installs | TypeScript |
 | [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy) | The largest open-source UI library! Community-made and free to use. Made with either CSS or Tailwind. | HTML |
+| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | Free Claude skill for websites that move when you scroll: scroll films, layered parallax and self-drawing paths, with a checkpoint screenshot script. | JavaScript |
 
 ### Writing and prompts
 
