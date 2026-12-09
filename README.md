@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 8 more saved since for the same skill library. They cover AI agents, design and motion, video, automation, security and hardware. Each one was reviewed and saved as a skill for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 17 more saved since for the same skill library. They cover AI agents, design and motion, video, automation, security and hardware. Each one was reviewed and saved as a skill for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**46 repositories, 9 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**55 repositories, 10 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -101,6 +101,20 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | --- | --- | --- |
 | [4xmen/Get-Github-Achievements](https://github.com/4xmen/Get-Github-Achievements) | How to get GitHub achievements, step by step; guides translated into 17 languages. | Python |
 | [fenrir2608/badgeMaster](https://github.com/fenrir2608/badgeMaster) | Get all GitHub badges in 5 minutes! | Markdown |
+
+### Creative apps and agent-ready tools (storytold / ArtCraft)
+
+| Repository | What it is | Language |
+| --- | --- | --- |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | See how any website, app or game works, then have AI build your own version. Open-source engine with 313 inspection tools, CLI and MCP. | Rust |
+| [storytold/photocraft](https://github.com/storytold/photocraft) | Open-source photo editor in pure Rust: layers, masks, real PSD files. | Rust |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | Open-source non-linear video editor with colour and sound. | Rust |
+| [storytold/effectcraft](https://github.com/storytold/effectcraft) | Motion graphics and compositing, 308 effects, Lottie import and export. | Rust |
+| [storytold/vectorcraft](https://github.com/storytold/vectorcraft) | Open-source vector art tool. | Rust |
+| [storytold/figcraft](https://github.com/storytold/figcraft) | Interface design and prototyping, offline and native. | Rust |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | IDE for AI image and video creation with a 2D canvas and 3D scene staging. | Rust |
+| [storytold/autocraft](https://github.com/storytold/autocraft) | Model harness for maintaining GitHub repos with a large backlog. | TypeScript |
+| [storytold/craft-ai-integrations](https://github.com/storytold/craft-ai-integrations) | One shared AI connection layer for all Craft apps. | Rust |
 
 ---
 
