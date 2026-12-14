@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 17 more saved since for the same skill library. They cover AI agents, design and motion, video, automation, security and hardware. Each one was reviewed and saved as a skill for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 18 more saved since for the same skill library. They cover AI agents, design and motion, video, automation, security and hardware. Each one was reviewed and saved as a skill for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**55 repositories, 10 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**56 repositories, 10 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -17,6 +17,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and... | Python |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Vercel's official collection of agent skills | JavaScript |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | The open agent skills tool - npx skills | TypeScript |
+| [Client-works-mata/ai-council](https://github.com/Client-works-mata/ai-council) | Reusable agent skill that pressure-tests ideas and decisions from five angles: constraint, first principles, expansionist, outsider, executor. | - |
 
 ### Design, UI/UX and motion
 
@@ -31,17 +32,12 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy) | The largest open-source UI library! Community-made and free to use. Made with either CSS or Tailwind. | HTML |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | Free Claude skill for websites that move when you scroll: scroll films, layered parallax and self-drawing paths, with a checkpoint screenshot script. | JavaScript |
 
-### Writing and prompts
+### Writing, prompts and marketing
 
 | Repository | What it is | Language |
 | --- | --- | --- |
 | [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and... | JavaScript |
 | [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) | A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention | - |
-
-### Marketing and SEO
-
-| Repository | What it is | Language |
-| --- | --- | --- |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse... | Python |
 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze... | Python |
 
