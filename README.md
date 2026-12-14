@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 18 more saved since for the same skill library. They cover AI agents, design and motion, video, automation, security and hardware. Each one was reviewed and saved as a skill for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 19 more saved since for the same skill library (one of those I sent for study rather than starring, marked below). They cover AI agents, design and motion, video, automation, security and hardware. Each one was reviewed and saved as a skill for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**56 repositories, 10 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**57 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -112,6 +112,12 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [storytold/autocraft](https://github.com/storytold/autocraft) | Model harness for maintaining GitHub repos with a large backlog. | TypeScript |
 | [storytold/craft-ai-integrations](https://github.com/storytold/craft-ai-integrations) | One shared AI connection layer for all Craft apps. | Rust |
 
+### 3D, CAD and print
+
+| Repository | What it is | Language |
+| --- | --- | --- |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) † | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | Rust |
+
 ---
 
 ## About this list
@@ -120,6 +126,6 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 - Descriptions are the authors' own, shortened.
 - Licences belong to each source repo. Check them before reusing any code.
 - If this list helps you, a star on this repo is appreciated.
+- † Sent for study on 14 Dec 2026 and listed because it is now a skill in my library. Not starred: I do my own starring.
 
 Curated by [Dilux Lane](https://github.com/diluxlane), presented by Zyberlane.
-
