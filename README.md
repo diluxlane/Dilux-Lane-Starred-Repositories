@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 19 more saved since for the same skill library (one of those I sent for study rather than starring, marked below). They cover AI agents, design and motion, video, automation, security and hardware. Each one was reviewed and saved as a skill for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 21 more saved since for my skill library and tools collection. Three were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**57 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**59 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -18,6 +18,8 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Vercel's official collection of agent skills | JavaScript |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | The open agent skills tool - npx skills | TypeScript |
 | [Client-works-mata/ai-council](https://github.com/Client-works-mata/ai-council) | Reusable agent skill that pressure-tests ideas and decisions from five angles: constraint, first principles, expansionist, outsider, executor. | - |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) † | Native Rust desktop AI agent with fast screen capture, computer control, any-model support and MCP. | Rust |
+| [zicojiao/opendive](https://github.com/zicojiao/opendive) † | Voice-first open-source macOS AI agent using Gemini Live to see and control the desktop. | Swift |
 
 ### Design, UI/UX and motion
 
@@ -126,6 +128,6 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 - Descriptions are the authors' own, shortened.
 - Licences belong to each source repo. Check them before reusing any code.
 - If this list helps you, a star on this repo is appreciated.
-- † Sent for study on 14 Dec 2026 and listed because it is now a skill in my library. Not starred: I do my own starring.
+- † Shared for my workflow and listed without a GitHub star. I do my own starring.
 
 Curated by [Dilux Lane](https://github.com/diluxlane), presented by Zyberlane.
