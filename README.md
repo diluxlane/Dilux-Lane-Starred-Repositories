@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 21 more saved since for my skill library and tools collection. Three were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 22 more saved since for my skill library and tools collection. Four were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**59 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**60 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -84,6 +84,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. | TypeScript |
 | [usestrix/strix](https://github.com/usestrix/strix) | Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. | Python |
 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to... | TypeScript |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) † | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings: unit review, diff review and a six-phase audit, with a report schema and two zero-dependency validators | JavaScript |
 
 ### Hardware and XR
 
@@ -131,3 +132,4 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 - † Shared for my workflow and listed without a GitHub star. I do my own starring.
 
 Curated by [Dilux Lane](https://github.com/diluxlane), presented by Zyberlane.
+
