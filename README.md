@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 22 more saved since for my skill library and tools collection. Four were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 29 more saved since for my skill library and tools collection. Eleven were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**60 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**67 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -34,6 +34,8 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy) | The largest open-source UI library! Community-made and free to use. Made with either CSS or Tailwind. | HTML |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | Free Claude skill for websites that move when you scroll: scroll films, layered parallax and self-drawing paths, with a checkpoint screenshot script. | JavaScript |
 
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) † | Skills for designers and engineers: Apple-style fluid interfaces, animation audits, choreography and UI polish | Markdown |
+| [zivtech/accessibility-skills](https://github.com/zivtech/accessibility-skills) † | AI agent skills for accessibility testing and WCAG 2.2 audits, with real keyboard and screen-reader evidence | Python |
 ### Writing, prompts and marketing
 
 | Repository | What it is | Language |
@@ -43,6 +45,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse... | Python |
 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze... | Python |
 
+| [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills) † | Direct-response copywriting skills: angle finding, sales pages, ads, copy review and platform compliance | - |
 ### Video and media
 
 | Repository | What it is | Language |
@@ -58,6 +61,10 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [kunguma-vishnu/reanimate](https://github.com/kunguma-vishnu/reanimate) | Claude Code skill: give it an MP4, screen recording, GIF or link to a motion graphic and it rebuilds it in HyperFrames (HTML + GSAP), then compares the render frame by frame. | Python |
 | [moneyprojectd-beep/Yapper-Editor-](https://github.com/moneyprojectd-beep/Yapper-Editor-) | Transform any raw video into a fully furnished, edited video with animations, captions, sound effects, and music. | Python |
 
+| [vidmoat/skills](https://github.com/vidmoat/skills) † | Open Agent Skills for video editing: captions, audio ducking, colour and pacing, with ffmpeg-only paths | JavaScript |
+| [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) † | Open-source skills that teach an agent to make motion graphics: easing and timing, art direction, charts, lower thirds | JavaScript |
+| [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) † | Launch-grade motion graphics as code: brand motion spec, sixteen effects, reel export | Shell |
+| [karchebnyi/video-skills](https://github.com/karchebnyi/video-skills) † | Colour grading and voice mastering for video, built for coding agents | Python |
 ### Automation, data and APIs
 
 | Repository | What it is | Language |
