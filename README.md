@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 29 more saved since for my skill library and tools collection. Eleven were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 31 more saved since for my skill library and tools collection. Thirteen were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**67 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**69 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -36,6 +36,8 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) † | Skills for designers and engineers: Apple-style fluid interfaces, animation audits, choreography and UI polish | Markdown |
 | [zivtech/accessibility-skills](https://github.com/zivtech/accessibility-skills) † | AI agent skills for accessibility testing and WCAG 2.2 audits, with real keyboard and screen-reader evidence | Python |
+| [Remicht0/graphic-design-skills](https://github.com/Remicht0/graphic-design-skills) † | Graphic design as code: editorial and poster layout on a print grid, palette maths, dither, print preflight | Python |
+| [caoxg/claude-skill-aesthetic-foundations](https://github.com/caoxg/claude-skill-aesthetic-foundations) † | Aesthetic judgment for agents: composition, grid, typography, colour, hierarchy, negative space, and a seven-step critique protocol | - |
 ### Writing, prompts and marketing
 
 | Repository | What it is | Language |
