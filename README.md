@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 42 more saved since for my skill library and tools collection. Fourteen were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 51 more saved since for my skill library and tools collection. Fourteen were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**80 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**89 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -25,6 +25,9 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 
 | Repository | What it is | Language |
 | --- | --- | --- |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) † | Frontend design craft as a command system: context pass first, four surface modes, about twenty-five named playbooks, a craft floor before any UI edit, rendered verification. | Markdown |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) † | Design and build a site, portfolio or dashboard from a brief, plus a separate copywriting skill whose rules are checkable. | Markdown |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) † | Explains an idea by building it as a real isometric object in SVG, with a kit, a geometry audit and eight worked examples. | JavaScript |
 | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Keep your coding agent up to date with the latest web best practices | - |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | Python |
 | [danielwh2/cube-motion](https://github.com/danielwh2/cube-motion) | Four motions, no dials. Every duration, curve and distance is already decided, so the only thing left to choose is which element moves. | TypeScript |
@@ -50,6 +53,9 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [isjiamu/gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) † | Turns Markdown into paste-ready WeChat article HTML with six themes, a theme generator and two-gate validation | HTML |
 | Repository | What it is | Language |
 | --- | --- | --- |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) † | Sixteen conversion-focused marketing skills with per-skill versions, neighbour boundaries and an evals folder. | Markdown |
+| [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) † | Paid-media operating system: one conductor routing to 33 platform and task skills, read-only by default, changes behind approval and rollback. | Markdown |
+| [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) † | Stops the safe, average creative choice: name the default, leave it for a reason from this case, never swap a cliche for its opposite. | Python |
 | [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and... | JavaScript |
 | [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) | A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention | - |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse... | Python |
@@ -61,6 +67,8 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [ryansimmpson/reels-edit](https://github.com/ryansimmpson/reels-edit) † | 31 video editing styles for agents: talking head, podcast clips, faceless explainers and YouTube edits | Python |
 | Repository | What it is | Language |
 | --- | --- | --- |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) † | Cinematic product videos: 124 shot recipe cards with demos, a validated promo template, six-stage workflow and sound tooling. | Markdown |
+| [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) † | Eleven skills that run a channel: hook scored before the take, title and thumbnail as one pairing, retention read second by second, Shorts found inside long videos. | Python |
 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | Python |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) |  | Python |
 | [GargantuaX/gemini-watermark-remover](https://github.com/GargantuaX/gemini-watermark-remover) | A high-performance, 100% client-side tool for removing Gemini AI image & video watermarks. Built with pure JavaScript using mathematically precise... | JavaScript |
@@ -138,6 +146,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills) † | AI automation skills designed for Unity | C# |
 | Repository | What it is | Language |
 | --- | --- | --- |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) † | 28 Blender skills and 45 headless tools to build, animate, render and verify scenes and exports in Blender 5.2 LTS and 5.3. | Python |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) † | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | Rust |
 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) † | Meta's open-source model that rebuilds a scene's 3D shape, object placement and distances from photos or video (Apache 2.0). | Python |
 
@@ -152,4 +161,5 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 - † Shared for my workflow and listed without a GitHub star. I do my own starring.
 
 Curated by [Dilux Lane](https://github.com/diluxlane), presented by Zyberlane.
+
 
