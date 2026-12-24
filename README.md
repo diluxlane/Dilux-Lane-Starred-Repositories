@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 31 more saved since for my skill library and tools collection. Thirteen were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 32 more saved since for my skill library and tools collection. Fourteen were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**69 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**70 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -129,6 +129,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | Repository | What it is | Language |
 | --- | --- | --- |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) † | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | Rust |
+| [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) † | Meta's open-source model that rebuilds a scene's 3D shape, object placement and distances from photos or video (Apache 2.0). | Python |
 
 ---
 
@@ -141,4 +142,3 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 - † Shared for my workflow and listed without a GitHub star. I do my own starring.
 
 Curated by [Dilux Lane](https://github.com/diluxlane), presented by Zyberlane.
-
