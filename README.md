@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 32 more saved since for my skill library and tools collection. Fourteen were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 42 more saved since for my skill library and tools collection. Fourteen were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**70 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**80 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -32,6 +32,12 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [shajidhasan/batname](https://github.com/shajidhasan/batname) | Generate texts like "The Batman (2022)" film logo | Svelte |
 | [WatermelonCorp/watermelon-platform](https://github.com/WatermelonCorp/watermelon-platform) | Free React and Tailwind UI catalogue: components, animated blocks and dashboards, with a no-key MCP server and shadcn registry installs | TypeScript |
 | [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy) | The largest open-source UI library! Community-made and free to use. Made with either CSS or Tailwind. | HTML |
+| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) † | Universal motion design principles for AI agents: timing, easing, choreography and Disney principles adapted for UI | - |
+| [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) † | Designer Skills Collection: 111 agentic skills, commands and plugins from design research to systems, UI, interaction and delivery | Markdown |
+| [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) † | Logo design skill: brief, concepts, 16px and one-colour tests, editable SVG, with a 1,400+ logo reference library | HTML |
+| [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) † | Design workflow skills with Python scripts | Python |
+| [julianoczkowski/designer-skills](https://github.com/julianoczkowski/designer-skills) † | Agent skills that encode a design process so AI follows a structured path instead of producing random output | - |
+| [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) † | List of 67 DESIGN.md and SKILL.md design skill files for agentic tools | - |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | Free Claude skill for websites that move when you scroll: scroll films, layered parallax and self-drawing paths, with a checkpoint screenshot script. | JavaScript |
 
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) † | Skills for designers and engineers: Apple-style fluid interfaces, animation audits, choreography and UI polish | Markdown |
@@ -40,6 +46,8 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [caoxg/claude-skill-aesthetic-foundations](https://github.com/caoxg/claude-skill-aesthetic-foundations) † | Aesthetic judgment for agents: composition, grid, typography, colour, hierarchy, negative space, and a seven-step critique protocol | - |
 ### Writing, prompts and marketing
 
+| [minhnv0807/ai-business-skills](https://github.com/minhnv0807/ai-business-skills) † | 138 bilingual AI marketing skills with four role SOP packs, strategy, personal brand and regional playbooks | PowerShell |
+| [isjiamu/gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) † | Turns Markdown into paste-ready WeChat article HTML with six themes, a theme generator and two-gate validation | HTML |
 | Repository | What it is | Language |
 | --- | --- | --- |
 | [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and... | JavaScript |
@@ -50,6 +58,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills) † | Direct-response copywriting skills: angle finding, sales pages, ads, copy review and platform compliance | - |
 ### Video and media
 
+| [ryansimmpson/reels-edit](https://github.com/ryansimmpson/reels-edit) † | 31 video editing styles for agents: talking head, podcast clips, faceless explainers and YouTube edits | Python |
 | Repository | What it is | Language |
 | --- | --- | --- |
 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | Python |
@@ -126,6 +135,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 
 ### 3D, CAD and print
 
+| [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills) † | AI automation skills designed for Unity | C# |
 | Repository | What it is | Language |
 | --- | --- | --- |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) † | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | Rust |
@@ -142,3 +152,4 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 - † Shared for my workflow and listed without a GitHub star. I do my own starring.
 
 Curated by [Dilux Lane](https://github.com/diluxlane), presented by Zyberlane.
+
