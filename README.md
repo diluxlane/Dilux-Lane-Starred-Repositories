@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 53 more saved since for my skill library and tools collection. Thirty-six were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 54 more saved since for my skill library and tools collection. Thirty-seven were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**91 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**92 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -104,6 +104,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [codeaashu/free-claude-code](https://github.com/codeaashu/free-claude-code) | Use claude-code for free in the terminal, VSCode extension or via | Python |
 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. | Python |
 | [elder-plinius/G0DM0D3](https://github.com/elder-plinius/G0DM0D3) | LIBERATED AI CHAT | TypeScript |
+| [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) † | Real-time speech-to-speech model you run yourself: a voice sample and a written role prompt set the persona, then it listens and talks at once, interruptions included. Needs an NVIDIA GPU and a Hugging Face account that has accepted the gated weights. | Python |
 
 ### Security and reverse engineering
 
