@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 51 more saved since for my skill library and tools collection. Fourteen were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 53 more saved since for my skill library and tools collection. Thirty-six were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**89 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**91 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -47,6 +47,8 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [zivtech/accessibility-skills](https://github.com/zivtech/accessibility-skills) † | AI agent skills for accessibility testing and WCAG 2.2 audits, with real keyboard and screen-reader evidence | Python |
 | [Remicht0/graphic-design-skills](https://github.com/Remicht0/graphic-design-skills) † | Graphic design as code: editorial and poster layout on a print grid, palette maths, dither, print preflight | Python |
 | [caoxg/claude-skill-aesthetic-foundations](https://github.com/caoxg/claude-skill-aesthetic-foundations) † | Aesthetic judgment for agents: composition, grid, typography, colour, hierarchy, negative space, and a seven-step critique protocol | - |
+| [MengTo/threeui](https://github.com/MengTo/threeui) † | Open-source React catalogue of 50 WebGL and CSS interface components: liquid metal buttons, shader CTAs, constellation and ribbon fields, text on a path, CRT, globe, spark badge, loaders, with the iframe isolation and message-bridge pattern that makes one effect reusable. | TypeScript |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) † | GreenSock's official agent skills for GSAP: core tweens, timelines and the position parameter, ScrollTrigger, every plugin including SplitText and MorphSVG, utils, React and framework cleanup, performance. | Markdown |
 ### Writing, prompts and marketing
 
 | [minhnv0807/ai-business-skills](https://github.com/minhnv0807/ai-business-skills) † | 138 bilingual AI marketing skills with four role SOP packs, strategy, personal brand and regional playbooks | PowerShell |
