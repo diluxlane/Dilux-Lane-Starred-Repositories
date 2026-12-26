@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 54 more saved since for my skill library and tools collection. Thirty-seven were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 66 more saved since for my skill library and tools collection. Forty-nine were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**92 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**104 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -53,6 +53,8 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 
 | [minhnv0807/ai-business-skills](https://github.com/minhnv0807/ai-business-skills) † | 138 bilingual AI marketing skills with four role SOP packs, strategy, personal brand and regional playbooks | PowerShell |
 | [isjiamu/gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) † | Turns Markdown into paste-ready WeChat article HTML with six themes, a theme generator and two-gate validation | HTML |
+| [aronhy/marketing-skill-hub](https://github.com/aronhy/marketing-skill-hub) † | Thirteen overseas marketing playbooks: Meta, Google and TikTok ads, the CPA formula and stage-by-stage diagnosis, cold email deliverability, TikTok Shop, SEO and GEO, chargebacks, and network safety for ad accounts. Text is CC BY-NC. | Shell |
+| [stevenflanagan1/social-ai-team](https://github.com/stevenflanagan1/social-ai-team) † | Ten skills that run an SMB social team as a pipeline: brand onboarding from the live site and Instagram, monthly calendar, per-platform writers, scheduling, and a review that feeds the next month. No licence file. | Shell |
 | Repository | What it is | Language |
 | --- | --- | --- |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) † | Sixteen conversion-focused marketing skills with per-skill versions, neighbour boundaries and an evals folder. | Markdown |
@@ -86,6 +88,15 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) † | Open-source skills that teach an agent to make motion graphics: easing and timing, art direction, charts, lower thirds | JavaScript |
 | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) † | Launch-grade motion graphics as code: brand motion spec, sixteen effects, reel export | Shell |
 | [karchebnyi/video-skills](https://github.com/karchebnyi/video-skills) † | Colour grading and voice mastering for video, built for coding agents | Python |
+| [vargHQ/skills](https://github.com/vargHQ/skills) † | 85 video skills on one varg key: UGC ads with a locked creator and product, product videos, consistent characters, captions, overlays and titles with exact presets, an FFmpeg edit chain, and prompting for Seedance, Kling, Veo, Wan and the image models. Needs a paid varg key. | Python |
+| [blotato/contentskills](https://github.com/blotato/contentskills) † | 24 skills plus a hosted app: storyboard and produce short vertical video with themes, captions and effects, then the writing side from brand brief and 100 hooks to the scheduler. Needs the Blotato service. | JavaScript |
+| [SupercmoHQ/superCMO-skills](https://github.com/SupercmoHQ/superCMO-skills) † | 23 skills that run a whole campaign: product analysis, the product description that keeps a product identical, AI actors, storyboards, ad and UGC videos, product photography, competitor research. Needs a model provider key. | Python |
+| [ESRHENG/ai-ugc-realism-skill](https://github.com/ESRHENG/ai-ugc-realism-skill) † | Six realism rules and a ten-block prompt that make AI video read as phone footage, plus the character-sheet method. Needs any image-to-video model with reference images and native audio. | - |
+| [jasonlee-breadcrumb/silent-ugc](https://github.com/jasonlee-breadcrumb/silent-ugc) † | Clones a silent TikTok app-ad hook onto our own AI actor and app demo, then scales it into a one-face account. Needs the Arcads MCP. | - |
+| [Frio99/muse-ugc-skills](https://github.com/Frio99/muse-ugc-skills) † | A guided seven-step UGC walkthrough for Muse, with the master-image rule and review calibration that stop faces drifting. The manual route needs nothing. | Python |
+| [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio) † | Script-first UGC with a modular hook and body test matrix and a ten-gate anti-slop audit, plus a montage engine that measures a competitor's pacing and matches it. Ships a local studio app. | TypeScript |
+| [charlesdove977/UGC-Factory](https://github.com/charlesdove977/UGC-Factory) † | Fifteen Seedance 2.0 style prompt packs and a UGC ad CLI with a two-second hook framework. Needs Higgsfield and an image model. | JavaScript |
+| [AKCodez/higgsfield-claude-skills](https://github.com/AKCodez/higgsfield-claude-skills) † | Nineteen skills that drive Higgsfield in a browser with Playwright: character image to Seedance clip, plus fifteen style prompt generators. No licence file. | - |
 ### Automation, data and APIs
 
 | Repository | What it is | Language |
@@ -95,6 +106,7 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | Python |
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, | Python |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. | TypeScript |
+| [ArmanShirzad/SocialMediaContentCreationAndPostingAutomationPlatform](https://github.com/ArmanShirzad/SocialMediaContentCreationAndPostingAutomationPlatform) † | A Python pipeline that scrapes a source site, translates and summarises with an LLM, builds a voiceover and a stock-footage video, and posts to Telegram, X, YouTube and optionally Instagram every six hours with a database of what went where. Needs API keys and a host. | Python |
 
 ### AI access and apps
 
