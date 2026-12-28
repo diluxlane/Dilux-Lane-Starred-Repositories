@@ -1,10 +1,10 @@
 # Dilux Lane Starred Repositories
 
-A curated list of the 38 GitHub repositories I starred while building Zyberlane and Dilux Lane, plus 66 more saved since for my skill library and tools collection. Forty-nine were shared without a GitHub star and are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
+A curated list of the GitHub repositories I starred while building Zyberlane and Dilux Lane, plus the ones shared with me directly for my skill library and tools collection. Repos shared without a GitHub star are marked † below. They cover AI agents, design and motion, video, automation, security and hardware. The list tracks projects selected for my own workflow.
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**104 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**118 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -21,6 +21,9 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) † | Native Rust desktop AI agent with fast screen capture, computer control, any-model support and MCP. | Rust |
 | [zicojiao/opendive](https://github.com/zicojiao/opendive) † | Voice-first open-source macOS AI agent using Gemini Live to see and control the desktop. | Swift |
 
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Vercel's browser automation CLI for AI agents | Rust |
+| [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's public repository of Agent Skills, including frontend-design | Python |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for real engineers from Matt Pocock's .agents directory, including grill-me and grilling | Shell |
 ### Design, UI/UX and motion
 
 | Repository | What it is | Language |
@@ -97,6 +100,8 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio) † | Script-first UGC with a modular hook and body test matrix and a ten-gate anti-slop audit, plus a montage engine that measures a competitor's pacing and matches it. Ships a local studio app. | TypeScript |
 | [charlesdove977/UGC-Factory](https://github.com/charlesdove977/UGC-Factory) † | Fifteen Seedance 2.0 style prompt packs and a UGC ad CLI with a two-second hook framework. Needs Higgsfield and an image model. | JavaScript |
 | [AKCodez/higgsfield-claude-skills](https://github.com/AKCodez/higgsfield-claude-skills) † | Nineteen skills that drive Higgsfield in a browser with Playwright: character image to Seedance clip, plus fifteen style prompt generators. No licence file. | - |
+| [Aaryan6/ai-video-library](https://github.com/Aaryan6/ai-video-library) | 518 live HTML/CSS/GSAP captions, animations, themes, backgrounds, cutouts, synthesized SFX and AI music for code-built videos, with a zero-clone CLI and three render routes | HTML |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | HeyGen's HTML-to-MP4 framework: write HTML, render frame by frame from a paused timeline, with a studio app and agent skills | TypeScript |
 ### Automation, data and APIs
 
 | Repository | What it is | Language |
@@ -127,6 +132,15 @@ A curated list of the 38 GitHub repositories I starred while building Zyberlane 
 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to... | TypeScript |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) † | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings: unit review, diff review and a six-phase audit, with a report schema and two zero-dependency validators | JavaScript |
 
+| [Seezo-io/cursor-security-rules](https://github.com/Seezo-io/cursor-security-rules) | Cursor rules that keep AI-written code secure: input validation, auth and authorisation, encryption, secrets, configuration, error handling, deployment, mobile and the OWASP Top 10 as always-on rules | - |
+| [LadyKerr/Vibe-Security-Skill](https://github.com/LadyKerr/Vibe-Security-Skill) | Agent skill that runs a 30-point audit on vibe-coded projects: stack detection, critical checks first, every check scored out of 10 with a fix time, and a project score out of 100 | - |
+| [vibeforge1111/vibeship-scanner](https://github.com/vibeforge1111/vibeship-scanner) | Free scanner for vibe coders: 2,000+ rulesets across 16 scanners (Opengrep, Trivy, Gitleaks, npm audit), with a copy-paste AI fix prompt per finding and a master fix prompt | Python |
+| [awarexone/AXguard](https://github.com/awarexone/AXguard) | Local security scanner for AI-built code: zero-dependency CLI, agent plugin and MCP server, 47 deterministic rules plus dataflow hunters, triage, verification and attack-path chaining | Python |
+| [benavlabs/vibe-check](https://github.com/benavlabs/vibe-check) | Security checklist for vibe-coded apps: an AI rules file, a live scan for exposed files, source maps, headers, CORS and cookies, and a 17-category code audit with manual tests | Python |
+| [astoj/vibe-security](https://github.com/astoj/vibe-security) | Security checklist for vibe coders: 17 areas from auth and RBAC to database rules, rate limiting, backups and incident response, with Next.js and React Native examples | - |
+| [firetix/vibe-coding-penetration-tester](https://github.com/firetix/vibe-coding-penetration-tester) | AI penetration tester for a deployed app: discovery, planning and testing agents on OpenAI, Anthropic or Ollama, Playwright automation and a written report | Python |
+| [GroundNG/VibeShift](https://github.com/GroundNG/VibeShift) | MCP security agent for AI-assisted coding: Semgrep SAST, Nuclei and ZAP checks, plus Playwright test recording with self-healing and visual regression | Python |
+| [raroque/vibe-security-skill](https://github.com/raroque/vibe-security-skill) | Agent skill that audits vibe-coded apps for the holes AI assistants leave: secrets, RLS and Firebase rules, auth, payments, rate limits, AI integration and deployment | - |
 ### Hardware and XR
 
 | Repository | What it is | Language |
