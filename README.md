@@ -4,7 +4,7 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**118 repositories, 11 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
+**119 entries, 12 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 
 ### Agent frameworks and runtimes
 
@@ -179,6 +179,12 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) † | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | Rust |
 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) † | Meta's open-source model that rebuilds a scene's 3D shape, object placement and distances from photos or video (Apache 2.0). | Python |
 
+### Software, Apps and Tools
+
+| Repository | What it is | Language |
+| --- | --- | --- |
+| [Sitepeel](https://chromewebstore.google.com/detail/khcjkaobanoeohahnlffnnppinoeljme) | Inspects a page's CSS, fonts, colours and spacing; exports static HTML/CSS; generates a DESIGN.md or AI rebuild prompt; extracts assets; previews a page in device frames. Freemium, one-time lifetime unlock, broad all-site browser permission. [Official site](https://sitepeel.dev/) | - |
+
 ---
 
 ## About this list
@@ -190,5 +196,4 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 - † Shared for my workflow and listed without a GitHub star. I do my own starring.
 
 Curated by [Dilux Lane](https://github.com/diluxlane), presented by Zyberlane.
-
 
