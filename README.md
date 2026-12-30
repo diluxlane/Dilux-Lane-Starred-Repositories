@@ -4,8 +4,7 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 
 > Dilux Lane is the personal creative studio of Dilux, founder of [Zyberlane](https://zyberlane.com). *Built Beyond Boundaries.*
 
-**119 entries, 12 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
-
+**122 entries, 12 categories.** All credit goes to the original authors. Each link opens the source repo with its own licence.
 ### Agent frameworks and runtimes
 
 | Repository | What it is | Language |
@@ -20,10 +19,10 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 | [Client-works-mata/ai-council](https://github.com/Client-works-mata/ai-council) | Reusable agent skill that pressure-tests ideas and decisions from five angles: constraint, first principles, expansionist, outsider, executor. | - |
 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) † | Native Rust desktop AI agent with fast screen capture, computer control, any-model support and MCP. | Rust |
 | [zicojiao/opendive](https://github.com/zicojiao/opendive) † | Voice-first open-source macOS AI agent using Gemini Live to see and control the desktop. | Swift |
-
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Vercel's browser automation CLI for AI agents | Rust |
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's public repository of Agent Skills, including frontend-design | Python |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for real engineers from Matt Pocock's .agents directory, including grill-me and grilling | Shell |
+
 ### Design, UI/UX and motion
 
 | Repository | What it is | Language |
@@ -45,21 +44,21 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 | [julianoczkowski/designer-skills](https://github.com/julianoczkowski/designer-skills) † | Agent skills that encode a design process so AI follows a structured path instead of producing random output | - |
 | [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) † | List of 67 DESIGN.md and SKILL.md design skill files for agentic tools | - |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | Free Claude skill for websites that move when you scroll: scroll films, layered parallax and self-drawing paths, with a checkpoint screenshot script. | JavaScript |
-
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) † | Skills for designers and engineers: Apple-style fluid interfaces, animation audits, choreography and UI polish | Markdown |
 | [zivtech/accessibility-skills](https://github.com/zivtech/accessibility-skills) † | AI agent skills for accessibility testing and WCAG 2.2 audits, with real keyboard and screen-reader evidence | Python |
 | [Remicht0/graphic-design-skills](https://github.com/Remicht0/graphic-design-skills) † | Graphic design as code: editorial and poster layout on a print grid, palette maths, dither, print preflight | Python |
 | [caoxg/claude-skill-aesthetic-foundations](https://github.com/caoxg/claude-skill-aesthetic-foundations) † | Aesthetic judgment for agents: composition, grid, typography, colour, hierarchy, negative space, and a seven-step critique protocol | - |
 | [MengTo/threeui](https://github.com/MengTo/threeui) † | Open-source React catalogue of 50 WebGL and CSS interface components: liquid metal buttons, shader CTAs, constellation and ribbon fields, text on a path, CRT, globe, spark badge, loaders, with the iframe isolation and message-bridge pattern that makes one effect reusable. | TypeScript |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) † | GreenSock's official agent skills for GSAP: core tweens, timelines and the position parameter, ScrollTrigger, every plugin including SplitText and MorphSVG, utils, React and framework cleanup, performance. | Markdown |
+
 ### Writing, prompts and marketing
 
+| Repository | What it is | Language |
+| --- | --- | --- |
 | [minhnv0807/ai-business-skills](https://github.com/minhnv0807/ai-business-skills) † | 138 bilingual AI marketing skills with four role SOP packs, strategy, personal brand and regional playbooks | PowerShell |
 | [isjiamu/gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) † | Turns Markdown into paste-ready WeChat article HTML with six themes, a theme generator and two-gate validation | HTML |
 | [aronhy/marketing-skill-hub](https://github.com/aronhy/marketing-skill-hub) † | Thirteen overseas marketing playbooks: Meta, Google and TikTok ads, the CPA formula and stage-by-stage diagnosis, cold email deliverability, TikTok Shop, SEO and GEO, chargebacks, and network safety for ad accounts. Text is CC BY-NC. | Shell |
 | [stevenflanagan1/social-ai-team](https://github.com/stevenflanagan1/social-ai-team) † | Ten skills that run an SMB social team as a pipeline: brand onboarding from the live site and Instagram, monthly calendar, per-platform writers, scheduling, and a review that feeds the next month. No licence file. | Shell |
-| Repository | What it is | Language |
-| --- | --- | --- |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) † | Sixteen conversion-focused marketing skills with per-skill versions, neighbour boundaries and an evals folder. | Markdown |
 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) † | Paid-media operating system: one conductor routing to 33 platform and task skills, read-only by default, changes behind approval and rollback. | Markdown |
 | [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) † | Stops the safe, average creative choice: name the default, leave it for a reason from this case, never swap a cliche for its opposite. | Python |
@@ -67,13 +66,14 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 | [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) | A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention | - |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse... | Python |
 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze... | Python |
-
 | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills) † | Direct-response copywriting skills: angle finding, sales pages, ads, copy review and platform compliance | - |
+| [mohrashard/kallaway-marketing-skill](https://github.com/mohrashard/kallaway-marketing-skill) † | Win with AI: a short-form marketing coach skill that asks about the business, then writes three video ideas, three hooks and a full script with captions, as chat instructions or a skill ZIP for Claude, ChatGPT or Gemini. Free. No licence file. | - |
+
 ### Video and media
 
-| [ryansimmpson/reels-edit](https://github.com/ryansimmpson/reels-edit) † | 31 video editing styles for agents: talking head, podcast clips, faceless explainers and YouTube edits | Python |
 | Repository | What it is | Language |
 | --- | --- | --- |
+| [ryansimmpson/reels-edit](https://github.com/ryansimmpson/reels-edit) † | 31 video editing styles for agents: talking head, podcast clips, faceless explainers and YouTube edits | Python |
 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) † | Cinematic product videos: 124 shot recipe cards with demos, a validated promo template, six-stage workflow and sound tooling. | Markdown |
 | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) † | Eleven skills that run a channel: hook scored before the take, title and thumbnail as one pairing, retention read second by second, Shorts found inside long videos. | Python |
 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | Python |
@@ -86,7 +86,6 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 | [darkzOGx/youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent) | 🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and... | JavaScript |
 | [kunguma-vishnu/reanimate](https://github.com/kunguma-vishnu/reanimate) | Claude Code skill: give it an MP4, screen recording, GIF or link to a motion graphic and it rebuilds it in HyperFrames (HTML + GSAP), then compares the render frame by frame. | Python |
 | [moneyprojectd-beep/Yapper-Editor-](https://github.com/moneyprojectd-beep/Yapper-Editor-) | Transform any raw video into a fully furnished, edited video with animations, captions, sound effects, and music. | Python |
-
 | [vidmoat/skills](https://github.com/vidmoat/skills) † | Open Agent Skills for video editing: captions, audio ducking, colour and pacing, with ffmpeg-only paths | JavaScript |
 | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) † | Open-source skills that teach an agent to make motion graphics: easing and timing, art direction, charts, lower thirds | JavaScript |
 | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) † | Launch-grade motion graphics as code: brand motion spec, sixteen effects, reel export | Shell |
@@ -102,6 +101,7 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 | [AKCodez/higgsfield-claude-skills](https://github.com/AKCodez/higgsfield-claude-skills) † | Nineteen skills that drive Higgsfield in a browser with Playwright: character image to Seedance clip, plus fifteen style prompt generators. No licence file. | - |
 | [Aaryan6/ai-video-library](https://github.com/Aaryan6/ai-video-library) | 518 live HTML/CSS/GSAP captions, animations, themes, backgrounds, cutouts, synthesized SFX and AI music for code-built videos, with a zero-clone CLI and three render routes | HTML |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | HeyGen's HTML-to-MP4 framework: write HTML, render frame by frame from a paused timeline, with a studio app and agent skills | TypeScript |
+
 ### Automation, data and APIs
 
 | Repository | What it is | Language |
@@ -131,7 +131,6 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 | [usestrix/strix](https://github.com/usestrix/strix) | Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. | Python |
 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to... | TypeScript |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) † | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings: unit review, diff review and a six-phase audit, with a report schema and two zero-dependency validators | JavaScript |
-
 | [Seezo-io/cursor-security-rules](https://github.com/Seezo-io/cursor-security-rules) | Cursor rules that keep AI-written code secure: input validation, auth and authorisation, encryption, secrets, configuration, error handling, deployment, mobile and the OWASP Top 10 as always-on rules | - |
 | [LadyKerr/Vibe-Security-Skill](https://github.com/LadyKerr/Vibe-Security-Skill) | Agent skill that runs a 30-point audit on vibe-coded projects: stack detection, critical checks first, every check scored out of 10 with a fix time, and a project score out of 100 | - |
 | [vibeforge1111/vibeship-scanner](https://github.com/vibeforge1111/vibeship-scanner) | Free scanner for vibe coders: 2,000+ rulesets across 16 scanners (Opengrep, Trivy, Gitleaks, npm audit), with a copy-paste AI fix prompt per finding and a master fix prompt | Python |
@@ -141,6 +140,9 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 | [firetix/vibe-coding-penetration-tester](https://github.com/firetix/vibe-coding-penetration-tester) | AI penetration tester for a deployed app: discovery, planning and testing agents on OpenAI, Anthropic or Ollama, Playwright automation and a written report | Python |
 | [GroundNG/VibeShift](https://github.com/GroundNG/VibeShift) | MCP security agent for AI-assisted coding: Semgrep SAST, Nuclei and ZAP checks, plus Playwright test recording with self-healing and visual regression | Python |
 | [raroque/vibe-security-skill](https://github.com/raroque/vibe-security-skill) | Agent skill that audits vibe-coded apps for the holes AI assistants leave: secrets, RLS and Firebase rules, auth, payments, rate limits, AI integration and deployment | - |
+| [tauh33dkhan/Hacking-Insecure-Firebase-Database](https://github.com/tauh33dkhan/Hacking-Insecure-Firebase-Database) † | Firebase security and bug-bounty guide: finding and testing insecure Firebase databases | - |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | AI autonomous penetration testing system: self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0 | Go |
+
 ### Hardware and XR
 
 | Repository | What it is | Language |
@@ -172,9 +174,9 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 
 ### 3D, CAD and print
 
-| [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills) † | AI automation skills designed for Unity | C# |
 | Repository | What it is | Language |
 | --- | --- | --- |
+| [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills) † | AI automation skills designed for Unity | C# |
 | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) † | 28 Blender skills and 45 headless tools to build, animate, render and verify scenes and exports in Blender 5.2 LTS and 5.3. | Python |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) † | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | Rust |
 | [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) † | Meta's open-source model that rebuilds a scene's 3D shape, object placement and distances from photos or video (Apache 2.0). | Python |
@@ -196,4 +198,3 @@ A curated list of the GitHub repositories I starred while building Zyberlane and
 - † Shared for my workflow and listed without a GitHub star. I do my own starring.
 
 Curated by [Dilux Lane](https://github.com/diluxlane), presented by Zyberlane.
-
